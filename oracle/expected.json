@@ -1,0 +1,140 @@
+{
+  "models/asl_io.py": {
+    "source": "asl_io/script.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 0.9999999925059035
+    }
+  },
+  "models/diet.py": {
+    "source": "diet/diet.py",
+    "kind": "executed",
+    "note": "results.yml in the original shows the same solution.",
+    "expected": {
+      "objective": 15.05,
+      "servings": {
+        "Cheeseburger": 4.0,
+        "Ham Sandwich": -0.0,
+        "Hamburger": -0.0,
+        "Fish Sandwich": 1.0,
+        "Chicken Sandwich": -0.0,
+        "Fries": 5.0,
+        "Sausage Biscuit": -0.0,
+        "Lowfat Milk": 4.0,
+        "Orange Juice": -0.0
+      }
+    }
+  },
+  "models/maxflow.py": {
+    "source": "maxflow/maxflow.py",
+    "kind": "executed",
+    "note": "results.yml in the original shows the same value.",
+    "expected": {
+      "objective": 14.0
+    }
+  },
+  "models/p_median.py": {
+    "source": "p_median/p-median.py",
+    "kind": "executed",
+    "note": "results.yml in the original shows the same solution.",
+    "expected": {
+      "objective": 6.431184939357673,
+      "open": [
+        "3",
+        "6",
+        "9"
+      ]
+    }
+  },
+  "models/pandas_min_cost_flow.py": {
+    "source": "pandas_min_cost_flow/min_cost_flow.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 5.0
+    }
+  },
+  "models/row_generation_mst.py": {
+    "source": "row_generation_mst/mst.py",
+    "kind": "executed",
+    "expected": {
+      "objective": 16.0,
+      "n_edges": 5
+    }
+  },
+  "models/transport.py": {
+    "source": "transport/transport.py",
+    "kind": "executed",
+    "note": "results.yml in the original shows the same value.",
+    "expected": {
+      "objective": 153.67499999999998
+    }
+  },
+  "models/network_interdiction/max_flow.py": {
+    "source": "network_interdiction/max_flow/max_flow_interdict.py",
+    "kind": "executed",
+    "note": "Values for 0, 1 and 2 attacks. The notebook shows the same totals.",
+    "expected": {
+      "interdiction": [
+        80.0,
+        10.0,
+        0.0
+      ],
+      "flow": [
+        80.0,
+        10.0,
+        -0.0
+      ]
+    }
+  },
+  "models/network_interdiction/min_cost_flow.py": {
+    "source": "network_interdiction/min_cost_flow/min_cost_flow_interdict.py",
+    "kind": "executed",
+    "note": "Values for 0, 1 and 2 attacks. The notebook shows the same totals.",
+    "expected": {
+      "interdiction": [
+        700.0,
+        7299.999999999998,
+        21000.0
+      ],
+      "flow": [
+        700.0,
+        7300.0,
+        21000.0
+      ]
+    }
+  },
+  "models/network_interdiction/multi_commodity_flow.py": {
+    "source": "network_interdiction/multi_commodity_flow/multi_commodity_flow_interdict.py",
+    "kind": "executed",
+    "note": "Values for 0, 1 and 2 attacks. The saved notebook ends with an error (no cplex).",
+    "expected": {
+      "interdiction": [
+        3600.0,
+        9600.000001999986,
+        143000.0
+      ],
+      "flow": [
+        3600.0,
+        9600.0,
+        143000.0
+      ]
+    }
+  },
+  "models/network_interdiction/shortest_path.py": {
+    "source": "network_interdiction/shortest_path/sp_interdict.py",
+    "kind": "executed",
+    "note": "Values for 0, 1 and 2 attacks. The notebook shows the same totals.",
+    "expected": {
+      "interdiction": [
+        5.0,
+        17.0,
+        100.0
+      ],
+      "flow": [
+        5.0,
+        17.0,
+        100.0
+      ]
+    }
+  }
+}
